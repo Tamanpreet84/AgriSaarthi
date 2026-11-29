@@ -131,7 +131,7 @@ export default function Login() {
                   {loading ? 'Signing in...' : 'Sign in'}
                 </button>
                 <button type="button" onClick={handleDemoLogin} className="w-full flex justify-center py-3 px-4 border border-emerald-200 rounded-xl text-sm font-bold text-[#145a32] bg-emerald-50 hover:bg-emerald-100 transition-all cursor-pointer">
-                  Instant Demo Sign In (Taman Preet Singh)
+                  Instant Demo
                 </button>
               </div>
             </form>
